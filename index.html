@@ -1,17 +1,36 @@
 <html lang="en">
-    <head>
-        <title>Amazing Login Validator</title>
-    </head>
 
-    <body>
-        <div class="Login_Containter">
-            <div class="Username">
-                <form method="POST">
-                    <label>Username: </label>
-                    <input type="text" value="username">
-                </form>
+<head>
+    <title>Amazing Login Validator</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+    <div class="Login_Containter">
+        <form method="POST" action="valdiation.php">
+            <div class="form_group">
+                <label for="username">Username: </label>
+                <input type="text" value="username" required>
             </div>
 
-        </div>
-    </body>
+            <div class="form_group">
+                <label for="username">Password:</label>
+                <input type="password" value="password" required>
+            </div>
+
+            <div class="form_button">
+                <button type="submit" class="login_button">Log In!</button>
+            </div>
+
+            <div class="form_button">
+                <button type="button" class="create_button" onclick="toggleforms('create')">Create Account</button>
+            </div>
+
+
+        </form>
+
+    </div>
+</body>
+
 </html>
